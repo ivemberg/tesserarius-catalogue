@@ -1,0 +1,3711 @@
+{
+  "$schema": "../schema/brands-catalogue.schema.json",
+  "schemaVersion": 1,
+  "version": 4,
+  "logos": {
+    "provider": "none"
+  },
+  "ads": {
+    "enabled": true
+  },
+  "brands": [
+    {
+      "id": "esselunga",
+      "name": "Esselunga",
+      "programme": "Fìdaty",
+      "aliases": [],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "esselunga.it",
+      "colors": {
+        "background": "#0F4C97",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "coop",
+      "name": "Coop",
+      "programme": "Carta Socio Coop",
+      "aliases": [
+        "Coop Alleanza 3.0",
+        "Unicoop Firenze",
+        "Ipercoop"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "coop.it",
+      "colors": {
+        "background": "#E2001A",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "conad",
+      "name": "Conad",
+      "programme": "Carta Insieme",
+      "aliases": [
+        "Spazio Conad",
+        "Sapori & Dintorni"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "conad.it",
+      "colors": {
+        "background": "#E4032E",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "carrefour",
+      "name": "Carrefour",
+      "programme": "Carta Spesamica",
+      "aliases": [
+        "Carrefour Market",
+        "Carrefour Express"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "carrefour.it",
+      "colors": {
+        "background": "#004E9F",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "lidl",
+      "name": "Lidl",
+      "programme": "Lidl Plus",
+      "aliases": [],
+      "country": "IT",
+      "category": "discount",
+      "domain": "lidl.it",
+      "colors": {
+        "background": "#0050AA",
+        "foreground": "#FFF000"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "penny",
+      "name": "Penny",
+      "programme": "PENNYCard",
+      "aliases": [
+        "Penny Market"
+      ],
+      "country": "IT",
+      "category": "discount",
+      "domain": "penny.it",
+      "colors": {
+        "background": "#CD1719",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "eurospin",
+      "name": "Eurospin",
+      "programme": "Eurospin Family",
+      "aliases": [],
+      "country": "IT",
+      "category": "discount",
+      "domain": "eurospin.it",
+      "colors": {
+        "background": "#0055A0",
+        "foreground": "#FFE600"
+      },
+      "symbology": "qr",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "md",
+      "name": "MD",
+      "programme": "Spesa Card",
+      "aliases": [
+        "MD Discount"
+      ],
+      "country": "IT",
+      "category": "discount",
+      "domain": "mdspa.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "todis",
+      "name": "Todis",
+      "programme": "Tessera Todis",
+      "aliases": [],
+      "country": "IT",
+      "category": "discount",
+      "domain": "todis.it",
+      "colors": {
+        "background": "#E2001A",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "pam-panorama",
+      "name": "Pam Panorama",
+      "programme": "Carta Per Te",
+      "aliases": [
+        "Pam",
+        "Panorama"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "pampanorama.it",
+      "colors": {
+        "background": "#E2001A",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "despar",
+      "name": "Despar",
+      "programme": "Carta Despar",
+      "aliases": [
+        "Eurospar",
+        "Interspar"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "despar.it",
+      "colors": {
+        "background": "#D6001C",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "crai",
+      "name": "Crai",
+      "programme": "Carta Crai",
+      "aliases": [],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "crai-supermercati.it",
+      "colors": {
+        "background": "#E2001A",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "sigma",
+      "name": "Sigma",
+      "programme": "Carta Sigma",
+      "aliases": [],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "supersigma.com",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "iper",
+      "name": "Iper La grande i",
+      "programme": "Carta Iper",
+      "aliases": [
+        "Iper"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "iper.it",
+      "colors": {
+        "background": "#7A1FA2",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "bennet",
+      "name": "Bennet",
+      "programme": "Carta Bennet",
+      "aliases": [],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "bennet.com",
+      "colors": {
+        "background": "#E2231A",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "famila",
+      "name": "Famila",
+      "programme": "Carta Famila",
+      "aliases": [],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "famila.it",
+      "colors": {
+        "background": "#FF602E",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "a-e-o",
+      "name": "A&O",
+      "programme": "Carta A&O",
+      "aliases": [
+        "A e O"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "aeo.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "deco",
+      "name": "Decò",
+      "programme": "Carta Essere Decò",
+      "aliases": [
+        "Deco"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "supermercatideco.it",
+      "colors": {
+        "background": "#F28C00",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "naturasi",
+      "name": "NaturaSì",
+      "programme": "Carta Vantaggi",
+      "aliases": [
+        "Naturasi"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "naturasi.it",
+      "colors": {
+        "background": "#49772A",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "mercato",
+      "name": "Mercatò",
+      "programme": "Fidelity Card Mercatò",
+      "aliases": [
+        "Mercato"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "mymercato.it",
+      "colors": {
+        "background": "#EA3500",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "tigros",
+      "name": "Tigros",
+      "programme": "Carta Tigros",
+      "aliases": [],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "tigros.it",
+      "colors": {
+        "background": "#FDCC07",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "il-gigante",
+      "name": "Il Gigante",
+      "programme": "Carta Il Gigante",
+      "aliases": [
+        "Gigante"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "ilgigante.net",
+      "colors": {
+        "background": "#0E4593",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "unes",
+      "name": "Unes",
+      "programme": "Unes Family",
+      "aliases": [
+        "U2"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "unes.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "iperal",
+      "name": "Iperal",
+      "programme": "Carta Iperal",
+      "aliases": [],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "iperal.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "italmark",
+      "name": "Italmark",
+      "programme": "Carta Nimis",
+      "aliases": [],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "italmark.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "basko",
+      "name": "Basko",
+      "programme": "Carta Basko",
+      "aliases": [],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "basko.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "gulliver",
+      "name": "Gulliver",
+      "programme": "Carta fedeltà Gulliver",
+      "aliases": [],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "gulliver-supermercati.it",
+      "colors": {
+        "background": "#009FE3",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "galassia",
+      "name": "Galassia",
+      "programme": "Carta Club",
+      "aliases": [],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "galassiasupermercati.it",
+      "colors": {
+        "background": "#1D3E8E",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "ali",
+      "name": "Alì",
+      "programme": "Carta Alì",
+      "aliases": [
+        "Alì Supermercati",
+        "Ali"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "alisupermercati.it",
+      "colors": {
+        "background": "#FF8801",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "cadoro",
+      "name": "Cadoro",
+      "programme": "Carta Cadoro",
+      "aliases": [],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "cadoro.it",
+      "colors": {
+        "background": "#F50606",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "maxi",
+      "name": "Maxì",
+      "programme": "Maxì Fidelity",
+      "aliases": [
+        "Maxì Family",
+        "Maxi"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "maxisupermercati.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "poli",
+      "name": "Poli",
+      "programme": "Carta Poli",
+      "aliases": [
+        "Regina",
+        "Orvea"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "gruppopoli.it",
+      "colors": {
+        "background": "#477187",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "superconti",
+      "name": "Superconti",
+      "programme": "Carta Superconti",
+      "aliases": [],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "superconti.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "coal",
+      "name": "Coal",
+      "programme": "Carta fedeltà Coal",
+      "aliases": [],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "coal.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "oasi-tigre",
+      "name": "Oasi",
+      "programme": "Carta Unika",
+      "aliases": [
+        "Tigre",
+        "Tigre Amico",
+        "Gabrielli"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "gabriellispa.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "elite",
+      "name": "Elite",
+      "programme": "Carta Club Elite",
+      "aliases": [
+        "Super Elite",
+        "Elite Pet"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "superelite.it",
+      "colors": {
+        "background": "#9CB51C",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "dem",
+      "name": "DEM",
+      "programme": "Carta Fedeltà DEM",
+      "aliases": [
+        "Iper DEM"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "supermercatidem.com",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "pewex",
+      "name": "Pewex",
+      "programme": "Carta IN",
+      "aliases": [
+        "Pewex City"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "pewex.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "sole-365",
+      "name": "Sole 365",
+      "programme": "Carta Sole 365",
+      "aliases": [
+        "Sole365"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "sole365.it",
+      "colors": {
+        "background": "#F39200",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "dok",
+      "name": "Dok",
+      "programme": "Carta Arancio",
+      "aliases": [
+        "Megamark",
+        "Dok Supermercati"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "supermercatidok.it",
+      "colors": {
+        "background": "#F39200",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "gruppo-isa",
+      "name": "Nonna Isa",
+      "programme": "Carta fedeltà Isa",
+      "aliases": [
+        "Gruppo Isa",
+        "Dimeglio",
+        "Sidis"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "nonnaisa.com",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "pan",
+      "name": "Pan",
+      "programme": "Fidelity Card Pan",
+      "aliases": [
+        "Iperpan",
+        "Superpan"
+      ],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": "supermercatipan.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "douglas",
+      "name": "Douglas",
+      "programme": "Beauty Card",
+      "aliases": [
+        "Limoni",
+        "La Gardenia"
+      ],
+      "country": "IT",
+      "category": "beauty",
+      "domain": "douglas.it",
+      "colors": {
+        "background": "#C2EAE2",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "sephora",
+      "name": "Sephora",
+      "programme": "Beauty Pass",
+      "aliases": [],
+      "country": "IT",
+      "category": "beauty",
+      "domain": "sephora.it",
+      "colors": {
+        "background": "#000000",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "kiko",
+      "name": "KIKO Milano",
+      "programme": "KIKO Kisses",
+      "aliases": [
+        "Kiko"
+      ],
+      "country": "IT",
+      "category": "beauty",
+      "domain": "kikocosmetics.com",
+      "colors": {
+        "background": "#000000",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "acqua-e-sapone",
+      "name": "Acqua & Sapone",
+      "programme": "Carta Acqua & Sapone",
+      "aliases": [
+        "Acqua e Sapone"
+      ],
+      "country": "IT",
+      "category": "beauty",
+      "domain": "acquaesapone.it",
+      "colors": {
+        "background": "#E4007C",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "tigota",
+      "name": "Tigotà",
+      "programme": "Carta Tigotà",
+      "aliases": [
+        "Tigota"
+      ],
+      "country": "IT",
+      "category": "beauty",
+      "domain": "tigota.it",
+      "colors": {
+        "background": "#E5007D",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "pinalli",
+      "name": "Pinalli",
+      "programme": "Pinalli Card",
+      "aliases": [],
+      "country": "IT",
+      "category": "beauty",
+      "domain": "pinalli.it",
+      "colors": {
+        "background": "#000000",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "bottega-verde",
+      "name": "Bottega Verde",
+      "programme": "Bottega Verde Card",
+      "aliases": [],
+      "country": "IT",
+      "category": "beauty",
+      "domain": "bottegaverde.it",
+      "colors": {
+        "background": "#68895C",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "caddys",
+      "name": "Caddy's",
+      "programme": "Carta Caddy's",
+      "aliases": [
+        "Caddys"
+      ],
+      "country": "IT",
+      "category": "beauty",
+      "domain": "caddys.it",
+      "colors": {
+        "background": "#003CA6",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "dm",
+      "name": "dm",
+      "programme": "la mia dm",
+      "aliases": [
+        "dm drogerie markt"
+      ],
+      "country": "IT",
+      "category": "beauty",
+      "domain": "dm-drogeriemarkt.it",
+      "colors": {
+        "background": "#002878",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "yves-rocher",
+      "name": "Yves Rocher",
+      "programme": "Carta fedeltà Yves Rocher",
+      "aliases": [],
+      "country": "IT",
+      "category": "beauty",
+      "domain": "yves-rocher.it",
+      "colors": {
+        "background": "#00703C",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "rituals",
+      "name": "Rituals",
+      "programme": "My Rituals",
+      "aliases": [],
+      "country": "IT",
+      "category": "beauty",
+      "domain": "rituals.com",
+      "colors": {
+        "background": "#E8E2D6",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "ethos",
+      "name": "Ethos Profumerie",
+      "programme": "Ethos Card",
+      "aliases": [
+        "Ethos"
+      ],
+      "country": "IT",
+      "category": "beauty",
+      "domain": "ethos.it",
+      "colors": {
+        "background": "#000000",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "erbolario",
+      "name": "L'Erbolario",
+      "programme": "Programma Fedeltà L'Erbolario",
+      "aliases": [
+        "Erbolario"
+      ],
+      "country": "IT",
+      "category": "beauty",
+      "domain": "erbolario.com",
+      "colors": {
+        "background": "#5E8C31",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "wycon",
+      "name": "Wycon",
+      "programme": "WYCON SQUAD",
+      "aliases": [],
+      "country": "IT",
+      "category": "beauty",
+      "domain": "wyconcosmetics.com",
+      "colors": {
+        "background": "#FFC8C7",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "benu",
+      "name": "BENU Farmacia",
+      "programme": "Carta EXTRA",
+      "aliases": [
+        "BENU",
+        "Lloyds Farmacia"
+      ],
+      "country": "IT",
+      "category": "pharmacy",
+      "domain": "benufarma.it",
+      "colors": {
+        "background": "#00A651",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "dr-max",
+      "name": "Dr. Max",
+      "programme": "Carta Fedeltà Dr. Max",
+      "aliases": [
+        "Dr Max"
+      ],
+      "country": "IT",
+      "category": "pharmacy",
+      "domain": "drmax.it",
+      "colors": {
+        "background": "#78BE20",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "mediaworld",
+      "name": "MediaWorld",
+      "programme": "MediaWorld Club",
+      "aliases": [
+        "Media World"
+      ],
+      "country": "IT",
+      "category": "electronics",
+      "domain": "mediaworld.it",
+      "colors": {
+        "background": "#DF0000",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "unieuro",
+      "name": "Unieuro",
+      "programme": "Unieuro Club",
+      "aliases": [],
+      "country": "IT",
+      "category": "electronics",
+      "domain": "unieuro.it",
+      "colors": {
+        "background": "#F7983A",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "euronics",
+      "name": "Euronics",
+      "programme": "Star Club",
+      "aliases": [],
+      "country": "IT",
+      "category": "electronics",
+      "domain": "euronics.it",
+      "colors": {
+        "background": "#0057A0",
+        "foreground": "#FFED00"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "expert",
+      "name": "Expert",
+      "programme": "MyExpert",
+      "aliases": [],
+      "country": "IT",
+      "category": "electronics",
+      "domain": "expert.it",
+      "colors": {
+        "background": "#003D7C",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "trony",
+      "name": "Trony",
+      "programme": "Carta Fan",
+      "aliases": [],
+      "country": "IT",
+      "category": "electronics",
+      "domain": "trony.it",
+      "colors": {
+        "background": "#052B5A",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "comet",
+      "name": "Comet",
+      "programme": "Carta Comet Mia",
+      "aliases": [],
+      "country": "IT",
+      "category": "electronics",
+      "domain": "comet.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "enilive",
+      "name": "Enilive",
+      "programme": "Più Insieme",
+      "aliases": [
+        "Eni",
+        "Plenitude"
+      ],
+      "country": "IT",
+      "category": "fuel",
+      "domain": "enilive.it",
+      "colors": {
+        "background": "#FFD100",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "qr",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "ip",
+      "name": "IP",
+      "programme": "DRIV&",
+      "aliases": [
+        "Esso",
+        "IPlanet",
+        "Italiana Petroli"
+      ],
+      "country": "IT",
+      "category": "fuel",
+      "domain": "gruppoapi.com",
+      "colors": {
+        "background": "#0055A4",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "qr",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "q8",
+      "name": "Q8",
+      "programme": "Star Q8",
+      "aliases": [],
+      "country": "IT",
+      "category": "fuel",
+      "domain": "q8.it",
+      "colors": {
+        "background": "#0068B3",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "ovs",
+      "name": "OVS",
+      "programme": "OVS Card",
+      "aliases": [],
+      "country": "IT",
+      "category": "fashion",
+      "domain": "ovs.it",
+      "colors": {
+        "background": "#1D1D1B",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "upim",
+      "name": "Upim",
+      "programme": "Upim Card",
+      "aliases": [],
+      "country": "IT",
+      "category": "fashion",
+      "domain": "upim.it",
+      "colors": {
+        "background": "#E2001A",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "coin",
+      "name": "Coin",
+      "programme": "Coin Card",
+      "aliases": [],
+      "country": "IT",
+      "category": "fashion",
+      "domain": "coin.it",
+      "colors": {
+        "background": "#000000",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "rinascente",
+      "name": "Rinascente",
+      "programme": "Rinascente Card",
+      "aliases": [
+        "La Rinascente"
+      ],
+      "country": "IT",
+      "category": "fashion",
+      "domain": "rinascente.it",
+      "colors": {
+        "background": "#000000",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "piazza-italia",
+      "name": "Piazza Italia",
+      "programme": "Piazza Italia Card",
+      "aliases": [],
+      "country": "IT",
+      "category": "fashion",
+      "domain": "piazzaitalia.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "kiabi",
+      "name": "Kiabi",
+      "programme": "Carta fedeltà Kiabi",
+      "aliases": [],
+      "country": "IT",
+      "category": "fashion",
+      "domain": "kiabi.it",
+      "colors": {
+        "background": "#0060A9",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "terranova",
+      "name": "Terranova",
+      "programme": "WE Terranova Fidelity Card",
+      "aliases": [],
+      "country": "IT",
+      "category": "fashion",
+      "domain": "terranovastyle.com",
+      "colors": {
+        "background": "#000000",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "calliope",
+      "name": "Calliope",
+      "programme": "Wonder Club",
+      "aliases": [],
+      "country": "IT",
+      "category": "fashion",
+      "domain": "calliope.style",
+      "colors": {
+        "background": "#000000",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "calzedonia",
+      "name": "Calzedonia",
+      "programme": "Calzedonia Card",
+      "aliases": [],
+      "country": "IT",
+      "category": "fashion",
+      "domain": "calzedonia.com",
+      "colors": {
+        "background": "#000000",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "intimissimi",
+      "name": "Intimissimi",
+      "programme": "My Intimissimi",
+      "aliases": [],
+      "country": "IT",
+      "category": "fashion",
+      "domain": "intimissimi.com",
+      "colors": {
+        "background": "#000000",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "tezenis",
+      "name": "Tezenis",
+      "programme": "Tezenis Club",
+      "aliases": [],
+      "country": "IT",
+      "category": "fashion",
+      "domain": "tezenis.com",
+      "colors": {
+        "background": "#E4007C",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "yamamay",
+      "name": "Yamamay",
+      "programme": "Yamamay Card",
+      "aliases": [],
+      "country": "IT",
+      "category": "fashion",
+      "domain": "yamamay.com",
+      "colors": {
+        "background": "#C70931",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "carpisa",
+      "name": "Carpisa",
+      "programme": "Carpisa Card",
+      "aliases": [],
+      "country": "IT",
+      "category": "fashion",
+      "domain": "carpisa.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "golden-point",
+      "name": "Golden Point",
+      "programme": "Goldenpoint Club",
+      "aliases": [
+        "Goldenpoint"
+      ],
+      "country": "IT",
+      "category": "fashion",
+      "domain": "goldenpoint.com",
+      "colors": {
+        "background": "#000000",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "original-marines",
+      "name": "Original Marines",
+      "programme": "My Original",
+      "aliases": [],
+      "country": "IT",
+      "category": "fashion",
+      "domain": "originalmarines.com",
+      "colors": {
+        "background": "#003A70",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "conbipel",
+      "name": "Conbipel",
+      "programme": "Con Te Card",
+      "aliases": [],
+      "country": "IT",
+      "category": "fashion",
+      "domain": "conbipel.com",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "h-and-m",
+      "name": "H&M",
+      "programme": "H&M Membership",
+      "aliases": [
+        "H e M",
+        "HM"
+      ],
+      "country": "IT",
+      "category": "fashion",
+      "domain": "hm.com",
+      "colors": {
+        "background": "#E50010",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "deichmann",
+      "name": "Deichmann",
+      "programme": "DEICHMANN Plus",
+      "aliases": [],
+      "country": "IT",
+      "category": "shoes",
+      "domain": "deichmann.com",
+      "colors": {
+        "background": "#009B3A",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "qr",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "pittarosso",
+      "name": "PittaRosso",
+      "programme": "PCard Fidelity",
+      "aliases": [
+        "Pitta Rosso"
+      ],
+      "country": "IT",
+      "category": "shoes",
+      "domain": "pittarosso.com",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "pittarello",
+      "name": "Pittarello",
+      "programme": "Pittarello Card",
+      "aliases": [],
+      "country": "IT",
+      "category": "shoes",
+      "domain": "pittarello.com",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "scarpe-e-scarpe",
+      "name": "Scarpe & Scarpe",
+      "programme": "Card Scarpe & Scarpe",
+      "aliases": [
+        "Scarpe e Scarpe"
+      ],
+      "country": "IT",
+      "category": "shoes",
+      "domain": "scarpescarpe.it",
+      "colors": {
+        "background": "#000000",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "primadonna",
+      "name": "Primadonna",
+      "programme": "Privilege Club",
+      "aliases": [
+        "Primadonna Collection"
+      ],
+      "country": "IT",
+      "category": "shoes",
+      "domain": "primadonnacollection.com",
+      "colors": {
+        "background": "#000000",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "bata",
+      "name": "Bata",
+      "programme": "Bata Club",
+      "aliases": [],
+      "country": "IT",
+      "category": "shoes",
+      "domain": "bata.com",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "geox",
+      "name": "Geox",
+      "programme": "Benefeet",
+      "aliases": [],
+      "country": "IT",
+      "category": "shoes",
+      "domain": "geox.com",
+      "colors": {
+        "background": "#000000",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "primigi",
+      "name": "Primigi",
+      "programme": "Fidelity Card Primigi",
+      "aliases": [],
+      "country": "IT",
+      "category": "shoes",
+      "domain": "primigi.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "decathlon",
+      "name": "Decathlon",
+      "programme": "Decathlon Membership",
+      "aliases": [],
+      "country": "IT",
+      "category": "sport",
+      "domain": "decathlon.it",
+      "colors": {
+        "background": "#3743BB",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "cisalfa",
+      "name": "Cisalfa",
+      "programme": "Cisalfa Card",
+      "aliases": [
+        "Cisalfa Sport"
+      ],
+      "country": "IT",
+      "category": "sport",
+      "domain": "cisalfasport.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "aw-lab",
+      "name": "AW Lab",
+      "programme": "AW LAB Club",
+      "aliases": [],
+      "country": "IT",
+      "category": "sport",
+      "domain": "aw-lab.com",
+      "colors": {
+        "background": "#003EA5",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "qr",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "foot-locker",
+      "name": "Foot Locker",
+      "programme": "FLX",
+      "aliases": [],
+      "country": "IT",
+      "category": "sport",
+      "domain": "footlocker.it",
+      "colors": {
+        "background": "#000000",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "sportler",
+      "name": "Sportler",
+      "programme": "SPORTLER Card",
+      "aliases": [],
+      "country": "IT",
+      "category": "sport",
+      "domain": "sportler.com",
+      "colors": {
+        "background": "#014F91",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "ikea",
+      "name": "IKEA",
+      "programme": "IKEA Family",
+      "aliases": [],
+      "country": "IT",
+      "category": "home",
+      "domain": "ikea.com",
+      "colors": {
+        "background": "#0058A3",
+        "foreground": "#FFDB00"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "leroy-merlin",
+      "name": "Leroy Merlin",
+      "programme": "Carta Idea Più",
+      "aliases": [],
+      "country": "IT",
+      "category": "diy",
+      "domain": "leroymerlin.it",
+      "colors": {
+        "background": "#78BE20",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "brico-io",
+      "name": "Brico io",
+      "programme": "Carta Brico io",
+      "aliases": [
+        "Bricoio"
+      ],
+      "country": "IT",
+      "category": "diy",
+      "domain": "bricoio.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "bricocenter",
+      "name": "Bricocenter",
+      "programme": "Carta Bricocenter",
+      "aliases": [],
+      "country": "IT",
+      "category": "diy",
+      "domain": "bricocenter.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "obi",
+      "name": "OBI",
+      "programme": "heyOBI",
+      "aliases": [],
+      "country": "IT",
+      "category": "diy",
+      "domain": "obi-italia.it",
+      "colors": {
+        "background": "#FF7E21",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "qr",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "kasanova",
+      "name": "Kasanova",
+      "programme": "Kasanova Card",
+      "aliases": [],
+      "country": "IT",
+      "category": "home",
+      "domain": "kasanova.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "risparmio-casa",
+      "name": "Risparmio Casa",
+      "programme": "Carta fedeltà Risparmio Casa",
+      "aliases": [],
+      "country": "IT",
+      "category": "home",
+      "domain": "risparmiocasa.com",
+      "colors": {
+        "background": "#284F9A",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "thun",
+      "name": "Thun",
+      "programme": "Thun Club",
+      "aliases": [],
+      "country": "IT",
+      "category": "home",
+      "domain": "thun.com",
+      "colors": {
+        "background": "#007D7B",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "viridea",
+      "name": "Viridea",
+      "programme": "Carta Club Viridea",
+      "aliases": [],
+      "country": "IT",
+      "category": "garden",
+      "domain": "viridea.it",
+      "colors": {
+        "background": "#026B3E",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "arcaplanet",
+      "name": "Arcaplanet",
+      "programme": "Carta Arcaplanet",
+      "aliases": [],
+      "country": "IT",
+      "category": "pet",
+      "domain": "arcaplanet.it",
+      "colors": {
+        "background": "#F39200",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "isola-dei-tesori",
+      "name": "Isola dei Tesori",
+      "programme": "Carta Isola dei Tesori",
+      "aliases": [],
+      "country": "IT",
+      "category": "pet",
+      "domain": "isoladeitesori.it",
+      "colors": {
+        "background": "#4DB748",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "maxi-zoo",
+      "name": "Maxi Zoo",
+      "programme": "Maxi Zoo Friends",
+      "aliases": [],
+      "country": "IT",
+      "category": "pet",
+      "domain": "maxizoo.it",
+      "colors": {
+        "background": "#003B7A",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "lafeltrinelli",
+      "name": "laFeltrinelli",
+      "programme": "Carta Più",
+      "aliases": [
+        "Feltrinelli"
+      ],
+      "country": "IT",
+      "category": "books",
+      "domain": "lafeltrinelli.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "giunti",
+      "name": "Giunti al Punto",
+      "programme": "Giunti Card",
+      "aliases": [
+        "Giunti"
+      ],
+      "country": "IT",
+      "category": "books",
+      "domain": "giunti.it",
+      "colors": {
+        "background": "#01235C",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "ubik",
+      "name": "Ubik",
+      "programme": "Ubik Card",
+      "aliases": [],
+      "country": "IT",
+      "category": "books",
+      "domain": "ubiklibri.it",
+      "colors": {
+        "background": "#961224",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "toys-center",
+      "name": "Toys Center",
+      "programme": "Fidelity Card Toys Center",
+      "aliases": [],
+      "country": "IT",
+      "category": "toys",
+      "domain": "toyscenter.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "prenatal",
+      "name": "Prénatal",
+      "programme": "Carta Prénatal",
+      "aliases": [
+        "Prenatal"
+      ],
+      "country": "IT",
+      "category": "toys",
+      "domain": "prenatal.com",
+      "colors": {
+        "background": "#E92F6E",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "chicco",
+      "name": "Chicco",
+      "programme": "Carta Fedeltà Chicco",
+      "aliases": [],
+      "country": "IT",
+      "category": "toys",
+      "domain": "chicco.it",
+      "colors": {
+        "background": "#0067B1",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "autogrill",
+      "name": "Autogrill",
+      "programme": "My Autogrill",
+      "aliases": [],
+      "country": "IT",
+      "category": "food",
+      "domain": "autogrill.it",
+      "colors": {
+        "background": "#E30613",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "qr",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "burger-king",
+      "name": "Burger King",
+      "programme": "Corone",
+      "aliases": [],
+      "country": "IT",
+      "category": "food",
+      "domain": "burgerking.it",
+      "colors": {
+        "background": "#D62300",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "qr",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "old-wild-west",
+      "name": "Old Wild West",
+      "programme": "Old Wild West Rewards",
+      "aliases": [],
+      "country": "IT",
+      "category": "food",
+      "domain": "oldwildwest.it",
+      "colors": {
+        "background": "#6E3B23",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "qr",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "la-piadineria",
+      "name": "La Piadineria",
+      "programme": "Mondo Piada",
+      "aliases": [
+        "Piadineria"
+      ],
+      "country": "IT",
+      "category": "food",
+      "domain": "lapiadineria.com",
+      "colors": {
+        "background": "#8A2730",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "qr",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "trenitalia",
+      "name": "Trenitalia",
+      "programme": "CartaFRECCIA",
+      "aliases": [
+        "Frecciarossa",
+        "Frecce"
+      ],
+      "country": "IT",
+      "category": "travel",
+      "domain": "trenitalia.com",
+      "colors": {
+        "background": "#C8102E",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "code128",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "italo",
+      "name": "Italo",
+      "programme": "Italo Più",
+      "aliases": [],
+      "country": "IT",
+      "category": "travel",
+      "domain": "italotreno.com",
+      "colors": {
+        "background": "#A6192E",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "code128",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "ita-airways",
+      "name": "ITA Airways",
+      "programme": "Miles & More",
+      "aliases": [
+        "ITA",
+        "Volare"
+      ],
+      "country": "IT",
+      "category": "travel",
+      "domain": "ita-airways.com",
+      "colors": {
+        "background": "#00205B",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "code128",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "moby",
+      "name": "Moby",
+      "programme": "Moby Club",
+      "aliases": [
+        "Tirrenia"
+      ],
+      "country": "IT",
+      "category": "travel",
+      "domain": "moby.it",
+      "colors": {
+        "background": "#0498F1",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "code128",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "gnv",
+      "name": "GNV",
+      "programme": "myGNV Club",
+      "aliases": [
+        "Grandi Navi Veloci"
+      ],
+      "country": "IT",
+      "category": "travel",
+      "domain": "gnv.it",
+      "colors": {
+        "background": "#003F7D",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "code128",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "grimaldi",
+      "name": "Grimaldi Lines",
+      "programme": "Grimaldi Club",
+      "aliases": [
+        "Grimaldi"
+      ],
+      "country": "IT",
+      "category": "travel",
+      "domain": "grimaldi-lines.com",
+      "colors": {
+        "background": "#003B75",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "code128",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "uci-cinemas",
+      "name": "UCI Cinemas",
+      "programme": "myUCI",
+      "aliases": [
+        "UCI"
+      ],
+      "country": "IT",
+      "category": "cinema",
+      "domain": "ucicinemas.it",
+      "colors": {
+        "background": "#FDF103",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "qr",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "cinelandia",
+      "name": "Cinelandia",
+      "programme": "CinelandiaCard",
+      "aliases": [],
+      "country": "IT",
+      "category": "cinema",
+      "domain": "cinelandia.it",
+      "colors": {
+        "background": "#0B7AC1",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "payback",
+      "name": "Payback",
+      "programme": "Carta Payback",
+      "aliases": [
+        "Mondadori Store"
+      ],
+      "country": "IT",
+      "category": "multi",
+      "domain": "payback.it",
+      "colors": {
+        "background": "#003EB0",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": true,
+      "demo": false,
+      "verified": {
+        "colors": true,
+        "symbology": false
+      }
+    },
+    {
+      "id": "demo-panificio-del-borgo",
+      "name": "Panificio del Borgo",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "food",
+      "domain": null,
+      "colors": {
+        "background": "#C0392B",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "upca",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-ferramenta-lanterna",
+      "name": "Ferramenta Lanterna",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "diy",
+      "domain": null,
+      "colors": {
+        "background": "#1F6F8B",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-libreria-il-cortile",
+      "name": "Libreria Il Cortile",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "books",
+      "domain": null,
+      "colors": {
+        "background": "#F2C94C",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "code128",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-erboristeria-salvia",
+      "name": "Erboristeria Salvia",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "beauty",
+      "domain": null,
+      "colors": {
+        "background": "#2E7D32",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-ottica-lungolago",
+      "name": "Ottica Lungolago",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "optics",
+      "domain": null,
+      "colors": {
+        "background": "#6A1B9A",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-macelleria-san-rocco",
+      "name": "Macelleria San Rocco",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "food",
+      "domain": null,
+      "colors": {
+        "background": "#EF6C00",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-gelateria-polo-nord",
+      "name": "Gelateria Polo Nord",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "food",
+      "domain": null,
+      "colors": {
+        "background": "#FFFFFF",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean8",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-profumeria-ambra",
+      "name": "Profumeria Ambra",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "beauty",
+      "domain": null,
+      "colors": {
+        "background": "#263238",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-cartoleria-matita",
+      "name": "Cartoleria Matita",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "books",
+      "domain": null,
+      "colors": {
+        "background": "#D81B60",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-vivaio-le-serre",
+      "name": "Vivaio Le Serre",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "garden",
+      "domain": null,
+      "colors": {
+        "background": "#00897B",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "code39",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-pescheria-marea",
+      "name": "Pescheria Marea",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "food",
+      "domain": null,
+      "colors": {
+        "background": "#8D6E63",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "pdf417",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-enoteca-tre-botti",
+      "name": "Enoteca Tre Botti",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "food",
+      "domain": null,
+      "colors": {
+        "background": "#F5F0E1",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-farmacia-centrale",
+      "name": "Farmacia Centrale",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "pharmacy",
+      "domain": null,
+      "colors": {
+        "background": "#3949AB",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-pasticceria-zucchero",
+      "name": "Pasticceria Zucchero",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "food",
+      "domain": null,
+      "colors": {
+        "background": "#7CB342",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-lavanderia-bolla",
+      "name": "Lavanderia Bolla",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "home",
+      "domain": null,
+      "colors": {
+        "background": "#455A64",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "numberOnly",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-palestra-movimento",
+      "name": "Palestra Movimento",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "sport",
+      "domain": null,
+      "colors": {
+        "background": "#FFB300",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean8",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-cinema-aurora",
+      "name": "Cinema Aurora",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "cinema",
+      "domain": null,
+      "colors": {
+        "background": "#5D4037",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-bar-stazione",
+      "name": "Bar Stazione",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "food",
+      "domain": null,
+      "colors": {
+        "background": "#B3E5FC",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "upca",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-calzoleria-tacco",
+      "name": "Calzoleria Tacco",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "shoes",
+      "domain": null,
+      "colors": {
+        "background": "#212121",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "qr",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-drogheria-spezie",
+      "name": "Drogheria Spezie",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "food",
+      "domain": null,
+      "colors": {
+        "background": "#E57373",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-mercato-coperto",
+      "name": "Mercato Coperto",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": null,
+      "colors": {
+        "background": "#C0392B",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-fioreria-primula",
+      "name": "Fioreria Primula",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "garden",
+      "domain": null,
+      "colors": {
+        "background": "#1F6F8B",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "qr",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-edicola-piazza",
+      "name": "Edicola Piazza",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "books",
+      "domain": null,
+      "colors": {
+        "background": "#F2C94C",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean8",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-cantina-collina",
+      "name": "Cantina Collina",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "food",
+      "domain": null,
+      "colors": {
+        "background": "#2E7D32",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-merceria-filo",
+      "name": "Merceria Filo",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "fashion",
+      "domain": null,
+      "colors": {
+        "background": "#6A1B9A",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "code128",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-tabaccheria-corso",
+      "name": "Tabaccheria Corso",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "multi",
+      "domain": null,
+      "colors": {
+        "background": "#EF6C00",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-emporio-mela",
+      "name": "Emporio Mela",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "home",
+      "domain": null,
+      "colors": {
+        "background": "#FFFFFF",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-caseificio-prato",
+      "name": "Caseificio Prato",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "food",
+      "domain": null,
+      "colors": {
+        "background": "#263238",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-libreria-pagina",
+      "name": "Libreria Pagina",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "books",
+      "domain": null,
+      "colors": {
+        "background": "#D81B60",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-sartoria-ago",
+      "name": "Sartoria Ago",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "fashion",
+      "domain": null,
+      "colors": {
+        "background": "#00897B",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-ciclofficina-raggio",
+      "name": "Ciclofficina Raggio",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "sport",
+      "domain": null,
+      "colors": {
+        "background": "#8D6E63",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-pizzeria-forno-antico",
+      "name": "Pizzeria Forno Antico",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "food",
+      "domain": null,
+      "colors": {
+        "background": "#F5F0E1",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-torrefazione-moka",
+      "name": "Torrefazione Moka",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "food",
+      "domain": null,
+      "colors": {
+        "background": "#3949AB",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-biblioteca-civica",
+      "name": "Biblioteca Civica",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "books",
+      "domain": null,
+      "colors": {
+        "background": "#7CB342",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "code39",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-piscina-comunale",
+      "name": "Piscina Comunale",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "sport",
+      "domain": null,
+      "colors": {
+        "background": "#455A64",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "numberOnly",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-supermercato-quartiere",
+      "name": "Supermercato Quartiere",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": null,
+      "colors": {
+        "background": "#FFB300",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-discount-risparmio",
+      "name": "Discount Risparmio",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "discount",
+      "domain": null,
+      "colors": {
+        "background": "#5D4037",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-elettronica-volt",
+      "name": "Elettronica Volt",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "electronics",
+      "domain": null,
+      "colors": {
+        "background": "#B3E5FC",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "code39",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-giocattoli-trottola",
+      "name": "Giocattoli Trottola",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "toys",
+      "domain": null,
+      "colors": {
+        "background": "#212121",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "upca",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-ortofrutta-stagioni",
+      "name": "Ortofrutta Stagioni",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "food",
+      "domain": null,
+      "colors": {
+        "background": "#E57373",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-parafarmacia-camomilla",
+      "name": "Parafarmacia Camomilla",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "pharmacy",
+      "domain": null,
+      "colors": {
+        "background": "#C0392B",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-negozio-bio-germoglio",
+      "name": "Negozio Bio Germoglio",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "supermarket",
+      "domain": null,
+      "colors": {
+        "background": "#1F6F8B",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-cartolibreria-scuola",
+      "name": "Cartolibreria Scuola",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "books",
+      "domain": null,
+      "colors": {
+        "background": "#F2C94C",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-mobili-rovere",
+      "name": "Mobili Rovere",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "home",
+      "domain": null,
+      "colors": {
+        "background": "#2E7D32",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "code128",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-bricolage-martello",
+      "name": "Bricolage Martello",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "diy",
+      "domain": null,
+      "colors": {
+        "background": "#6A1B9A",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean8",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-animali-coda",
+      "name": "Animali Coda",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "pet",
+      "domain": null,
+      "colors": {
+        "background": "#EF6C00",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-gastronomia-mestolo",
+      "name": "Gastronomia Mestolo",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "food",
+      "domain": null,
+      "colors": {
+        "background": "#FFFFFF",
+        "foreground": "#1D1D1B"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-teatro-ridotto",
+      "name": "Teatro Ridotto",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "cinema",
+      "domain": null,
+      "colors": {
+        "background": "#263238",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "ean13",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-museo-del-ferro",
+      "name": "Museo del Ferro",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "multi",
+      "domain": null,
+      "colors": {
+        "background": "#D81B60",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "code128",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    },
+    {
+      "id": "demo-autolavaggio-schiuma",
+      "name": "Autolavaggio Schiuma",
+      "programme": "Carta fedeltà",
+      "aliases": [],
+      "country": "IT",
+      "category": "fuel",
+      "domain": null,
+      "colors": {
+        "background": "#00897B",
+        "foreground": "#FFFFFF"
+      },
+      "symbology": "aztec",
+      "logoEnabled": false,
+      "demo": true,
+      "verified": {
+        "colors": true,
+        "symbology": true
+      }
+    }
+  ]
+}
