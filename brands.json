@@ -1,9 +1,9 @@
 {
   "$schema": "../schema/brands-catalogue.schema.json",
   "schemaVersion": 1,
-  "version": 4,
+  "version": 5,
   "logos": {
-    "provider": "none"
+    "provider": "logodev"
   },
   "ads": {
     "enabled": true
